@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="100%" role="img" aria-label="Taveon LABS — Digii+ on Google Play">
+  <defs>
+    <linearGradient id="emerald-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="emerald-wash" cx="92%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#080B0A" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -0.04em; fill: #EFECE6; }
+    .val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 600; font-size: 14px; fill: #EFECE6; }
+    .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14.5px; fill: #A6B0AC; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.14em; fill: #798782; }
+    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; letter-spacing: 0.13em; fill: #10B981; }
+    .beam { animation: beamMove 6.4s ease-in-out infinite; }
+    @keyframes beamMove {
+      0%, 100% { transform: translateX(-220px); opacity: 0.2; }
+      50% { transform: translateX(980px); opacity: 0.9; }
+    }
+  </style>
+
+  
+  <rect width="1200" height="196" fill="#080B0A" />
+  <rect width="1200" height="196" fill="url(#emerald-wash)" />
+  <rect x="0" y="0" width="4" height="196" fill="#10B981" />
+  <rect x="0.5" y="0.5" width="1199" height="195" fill="none" stroke="#192822" />
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#15221D" />
+  <rect x="0" y="43" width="240" height="1.5" fill="url(#emerald-beam)" class="beam" />
+
+  
+  <text x="48" y="27" class="mono">01  ·  TAVEON LABS  →  SHIPPED APPLICATION</text>
+  <circle cx="998" cy="23" r="3.5" fill="#10B981" />
+  <text x="1012" y="27" class="tag">LIVE ON PLAY STORE ↗</text>
+
+  
+  <text x="48" y="102" font-size="44" class="title">DIGII+</text>
+  <text x="48" y="132" class="body">Production Android app built and published under Taveon LABS for daily academic workflows,</text>
+  <text x="48" y="153" class="body">attendance tracking, marks analytics, projections, and Google Play release engineering.</text>
+  <text x="48" y="179" class="mono">ANDROID  ·  GOOGLE PLAY CONSOLE  ·  QA VERIFICATION</text>
+
+  
+  <text x="1152" y="88" text-anchor="end" class="mono">STUDIO</text>
+  <text x="1152" y="107" text-anchor="end" class="val">Taveon LABS</text>
+
+  <text x="1152" y="138" text-anchor="end" class="mono">PACKAGE</text>
+  <text x="1152" y="157" text-anchor="end" class="val">com.maitri.mobile</text>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="100%" role="img" aria-label="Shubham Bhardwaj — Software Developer">
+  <defs>
+    <filter id="paper-wave" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.007 0.04" numOctaves="2" seed="7" result="noise">
+        <animate attributeName="baseFrequency" values="0.007 0.04;0.010 0.05;0.007 0.04" dur="11s" repeatCount="indefinite" />
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="15" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <linearGradient id="scan-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E62E00" stop-opacity="0" />
+      <stop offset="50%" stop-color="#E62E00" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#E62E00" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="l-clip-1">
+      <rect x="56" y="74" width="1088" height="84" />
+    </clipPath>
+    <clipPath id="l-clip-2">
+      <rect x="56" y="150" width="1088" height="84" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .display {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.045em;
+      fill: #0B0B0C;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      letter-spacing: 0.14em;
+      fill: #5F5F67;
+    }
+    .mono-bright {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      letter-spacing: 0.14em;
+      fill: #0B0B0C;
+    }
+    .sub {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      fill: #3E3E44;
+    }
+    .reveal-1 { animation: slideUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .reveal-2 { animation: slideUp 1.0s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .shutter { animation: shutterWipe 1.05s cubic-bezier(0.77, 0, 0.175, 1) forwards; }
+    .scan-line { animation: scanSweep 6s ease-in-out infinite; }
+    .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes slideUp {
+      from { transform: translateY(74px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes shutterWipe {
+      0% { transform: scaleX(0); transform-origin: 56px 0; }
+      45% { transform: scaleX(1); transform-origin: 56px 0; }
+      46% { transform-origin: 536px 0; }
+      100% { transform: scaleX(0); transform-origin: 536px 0; }
+    }
+    @keyframes scanSweep {
+      0%, 100% { transform: translateX(-280px); opacity: 0.2; }
+      50% { transform: translateX(960px); opacity: 0.9; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+  </style>
+
+  
+  <rect width="1200" height="310" fill="#F2EFE9" />
+
+  
+  <g filter="url(#paper-wave)" opacity="0.8">
+    <path d="M-40 250 Q 340 222, 700 252 T 1240 244" fill="none" stroke="#0B0B0C" stroke-opacity="0.11" stroke-width="1.2" />
+    <path d="M-40 272 Q 300 250, 660 274 T 1240 266" fill="none" stroke="#E62E00" stroke-opacity="0.24" stroke-width="0.9" />
+  </g>
+
+  
+  <rect x="0.5" y="0.5" width="1199" height="309" fill="none" stroke="#D2CEC5" />
+  <line x1="0" y1="50" x2="1200" y2="50" stroke="#D8D4CB" stroke-width="1" />
+  <line x1="0" y1="258" x2="1200" y2="258" stroke="#D8D4CB" stroke-width="1" />
+  <rect x="0" y="49" width="280" height="2" fill="url(#scan-light)" class="scan-line" />
+
+  
+  <text x="56" y="30" class="mono-bright">SOFTWARE DEVELOPER</text>
+  <text x="242" y="30" class="mono">·  TAVEON LABS</text>
+  <circle cx="1010" cy="26" r="3" fill="#E62E00" class="pulse-dot" />
+  <text x="1024" y="30" class="mono">GURUGRAM, IN</text>
+
+  
+  <g clip-path="url(#l-clip-1)">
+    <text x="56" y="142" font-size="78" class="display reveal-1">SHUBHAM</text>
+  </g>
+  <g clip-path="url(#l-clip-2)">
+    <text x="56" y="218" font-size="78" class="display reveal-2">BHARDWAJ</text>
+  </g>
+
+  
+  <rect x="56" y="152" width="480" height="3.5" fill="#0B0B0C" class="shutter" />
+  <rect x="56" y="152" width="18" height="3.5" fill="#E62E00" class="shutter" />
+
+  
+  <text x="1144" y="144" text-anchor="end" class="mono">PRIMARY STUDIO</text>
+  <text x="1144" y="166" text-anchor="end" font-size="16" class="display">Taveon LABS — Digii+</text>
+  <text x="1144" y="198" text-anchor="end" class="mono">ADDITIONAL WORK</text>
+  <text x="1144" y="220" text-anchor="end" font-size="16" class="display">Robotics Club — Robothon 3.0</text>
+
+  
+  <text x="56" y="289" class="sub">Building Android apps under Taveon LABS and shipping community web platforms.</text>
+  <text x="1144" y="289" text-anchor="end" class="mono">GITHUB.COM/SHUBHAMBHRDWJ</text>
+</svg>

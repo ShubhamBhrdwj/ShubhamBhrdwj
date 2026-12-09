@@ -1,0 +1,33 @@
+/* =========================================================
+   OPTICAL CURSOR (DESKTOP FINE POINTER ONLY)
+   ========================================================= */
+.optical-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  margin-top: -7px;
+  border: 1px solid #efece6;
+  mix-blend-mode: difference;
+  z-index: 98;
+  pointer-events: none;
+  opacity: 0;
+  display: none;
+  transition: width 150ms ease-out, height 150ms ease-out, margin 150ms ease-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .optical-cursor.is-active {
+    display: block;
+  }
+}
+
+.optical-cursor.is-hovering {
+  width: 32px;
+  height: 32px;
+  margin-left: -16px;
+  margin-top: -16px;
+  border-color: #e62e00;
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 42" width="100%" role="img" aria-label="Ticker">
+  <style>
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.16em; fill: #8E8E98; }
+    .hi { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.16em; fill: #EFECE6; font-weight: 600; }
+    .dot { fill: #FF2E00; }
+    .track { animation: scroll 22s linear infinite; }
+    @keyframes scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-1140px); }
+    }
+  </style>
+
+  <rect width="1200" height="42" fill="#0B0B0E" />
+  <line x1="0" y1="0.5" x2="1200" y2="0.5" stroke="#222228" />
+  <line x1="0" y1="41.5" x2="1200" y2="41.5" stroke="#222228" />
+
+  <g class="track">
+    <g>
+      <circle cx="20" cy="21" r="2.5" class="dot" />
+      <text x="38" y="25" class="hi">TAVEON LABS</text>
+      <text x="176" y="25" class="m">DIGII+ ON GOOGLE PLAY</text>
+      <circle cx="388" cy="21" r="2.5" class="dot" />
+      <text x="406" y="25" class="hi">ADDITIONAL WORK</text>
+      <text x="580" y="25" class="m">ROBOTICS CLUB · ROBOTHON 3.0</text>
+      <circle cx="854" cy="21" r="2.5" class="dot" />
+      <text x="872" y="25" class="m">C · JAVA · PYTHON · TYPESCRIPT</text>
+    </g>
+    <g transform="translate(1140, 0)">
+      <circle cx="20" cy="21" r="2.5" class="dot" />
+      <text x="38" y="25" class="hi">TAVEON LABS</text>
+      <text x="176" y="25" class="m">DIGII+ ON GOOGLE PLAY</text>
+      <circle cx="388" cy="21" r="2.5" class="dot" />
+      <text x="406" y="25" class="hi">ADDITIONAL WORK</text>
+      <text x="580" y="25" class="m">ROBOTICS CLUB · ROBOTHON 3.0</text>
+      <circle cx="854" cy="21" r="2.5" class="dot" />
+      <text x="872" y="25" class="m">C · JAVA · PYTHON · TYPESCRIPT</text>
+    </g>
+  </g>
+</svg>
