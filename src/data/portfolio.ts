@@ -52,7 +52,7 @@ export interface AdditionalProject {
 export const IDENTITY = {
   name: 'Shubham Bhardwaj',
   studio: 'Taveon LABS',
-  studioLogo: 'assets/ taveon / taveon - white.png',
+  studioLogo: 'assets/taveon/taveon-white.png',
   eyebrow: 'Software Developer',
   location: 'Gurugram, IN',
   heroStatement:
@@ -71,7 +71,7 @@ export const IDENTITY = {
 
 export const TAVEON_DIGII = {
   studioName: 'Taveon LABS',
-  studioLogo: 'assets/ taveon / taveon - white.png',
+  studioLogo: 'assets/taveon/taveon-white.png',
   studioAccentLead: 'Personal software studio',
   studioStatementRest: 'where Digii+ is built and published',
   studioLinks: [
@@ -87,7 +87,7 @@ export const TAVEON_DIGII = {
   product: {
     label: 'Flagship Release · Google Play',
     title: 'Digii+',
-    logo: ''assets / digii / logo / digibl.png',
+    logo: 'assets/digii/logo/digibl.png',
   summary:
   'Production mobile application published on Google Play under Taveon LABS. Built around academic attendance tracking, marks analytics, semester projection workflows, and end-to-end QA verification.',
   capabilities: 'Android · Play Console · QA Verification',
@@ -100,35 +100,35 @@ export const TAVEON_DIGII = {
       id: 'home',
       index: '01',
       label: 'Home',
-      src: 'assets/ digii / screens / 1.jpg',
+      src: 'assets/digii/screens/1.jpg',
       alt: 'Digii+ Home screen showing attendance summary and daily class schedule',
     },
     {
       id: 'attendance',
       index: '02',
       label: 'Attendance',
-      src: ''assets / digii / screens / 3.jpg',
+      src: 'assets/digii/screens/3.jpg',
   alt: 'Digii+ Attendance screen listing course-wise percentages',
       },
   {
     id: 'marks',
     index: '03',
     label: 'Marks',
-    src: ''assets / digii / screens / 2.jpg',
+    src: 'assets/digii/screens/2.jpg',
 alt: 'Digii+ Marks screen showing assessment records',
       },
 {
   id: 'projection',
     index: '04',
       label: 'Projection',
-        src: ''assets / digii / screens / 4.jpg',
+        src: 'assets/digii/screens/4.jpg',
   alt: 'Digii+ Attendance Projection simulator',
       },
 {
   id: 'timeline',
     index: '05',
       label: 'Timeline',
-        src: ''assets / digii / screens / 5.jpg',
+        src: 'assets/digii/screens/5.jpg',
   alt: 'Digii+ Lecture Timeline view',
       },
     ] satisfies GalleryAsset[],
@@ -158,14 +158,14 @@ export const additionalWork: readonly AdditionalProject[] = [
       {
         id: 'splash',
         label: 'Splash',
-        src: 'assets/ robothon / robothon - hero - desktop.png',
+        src: 'assets/robothon/robothon-hero-desktop.png',
         alt: 'Robothon 3.0 desktop splash screen for Robotics Club',
         caption: 'Robothon 3.0 — Desktop Splash (1440×900)',
       },
       {
         id: 'portal',
         label: 'Portal',
-        src: 'assets/ robothon / robothon - showcase - desktop.png',
+        src: 'assets/robothon/robothon-showcase-desktop.png',
         alt: 'Robothon 3.0 desktop participant portal view',
         caption: 'Robothon 3.0 — Desktop Portal (1440×900)',
       },
@@ -173,7 +173,7 @@ export const additionalWork: readonly AdditionalProject[] = [
     mobileView: {
       id: 'mobile',
       label: 'Mobile · 390×844',
-      src: ''assets / robothon / robothon - mobile.png',
+      src: 'assets/robothon/robothon-mobile.png',
   alt: 'Robothon 3.0 mobile responsive portal view',
     caption: 'Robothon 3.0 — Mobile (390×844)',
   },
