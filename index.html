@@ -1,166 +1,155 @@
 <!doctype html>
 <html lang="en" class="bg-[#070709] text-[#EFECE6]">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shubham Bhardwaj — Software Developer | Taveon LABS</title>
-    <meta
-      name="description"
-      content="Portfolio of Shubham Bhardwaj, Software Developer building apps under Taveon LABS — shipping Digii+ on Google Play alongside community web projects."
-    />
-    <meta name="theme-color" content="#070709" />
-    <link rel="icon" type="image/png" href="/assets/taveon/taveon-main.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Syne:wght@700;800&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body class="bg-[#070709] text-[#EFECE6] antialiased selection:bg-[#FF2E00] selection:text-[#070709]">
-    <!-- Full-Viewport Per-Pixel GLSL Fluid & Optical Refraction Canvas -->
-    <canvas id="webgl-stage" aria-hidden="true"></canvas>
 
-    <!-- Desktop Optical Cursor (fine pointer only) -->
-    <div id="optical-cursor" class="optical-cursor" aria-hidden="true"></div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Bhardwaj — Software Developer | Taveon LABS</title>
+  <meta name="description"
+    content="Portfolio of Shubham Bhardwaj, Software Developer building apps under Taveon LABS — shipping Digii+ on Google Play alongside community web projects." />
+  <meta name="theme-color" content="#070709" />
+  <link rel="icon" type="image/png" href="assets/taveon/taveon-main.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet" />
+</head>
 
-    <!-- Single Minimal Top Header (60px) -->
-    <header class="hud-top" aria-label="Primary navigation">
-      <a href="#act-hero" class="hud-brand">
-        <img
-          src="/assets/taveon/taveon-white.png"
-          alt="Taveon LABS"
-          class="hud-brand-mark"
-        />
-        <span>Shubham Bhardwaj</span>
-      </a>
+<body class="bg-[#070709] text-[#EFECE6] antialiased selection:bg-[#FF2E00] selection:text-[#070709]">
+  <!-- Full-Viewport Per-Pixel GLSL Fluid & Optical Refraction Canvas -->
+  <canvas id="webgl-stage" aria-hidden="true"></canvas>
 
-      <nav class="hud-nav" aria-label="Sections">
-        <a href="#act-digii" class="hud-nav-link">Taveon LABS</a>
-        <a href="#additional-work" class="hud-nav-link">Additional Work</a>
-        <a href="#act-stack" class="hud-nav-link">Stack</a>
-        <a href="#act-contact" class="hud-nav-link">Contact</a>
-      </nav>
+  <!-- Desktop Optical Cursor (fine pointer only) -->
+  <div id="optical-cursor" class="optical-cursor" aria-hidden="true"></div>
 
-      <div class="hud-right-group">
-        <div class="hud-progress-readout" aria-label="Scroll progress">
-          <span id="hud-scroll-pct">00%</span>
-        </div>
-        <button
-          type="button"
-          id="mobile-menu-toggle"
-          class="mobile-menu-toggle"
-          aria-expanded="false"
-          aria-controls="mobile-menu"
-        >
-          Menu
-        </button>
+  <!-- Single Minimal Top Header (60px) -->
+  <header class="hud-top" aria-label="Primary navigation">
+    <a href="#act-hero" class="hud-brand">
+      <img src="assets/taveon/taveon-white.png" alt="Taveon LABS" class="hud-brand-mark" />
+      <span>Shubham Bhardwaj</span>
+    </a>
+
+    <nav class="hud-nav" aria-label="Sections">
+      <a href="#act-digii" class="hud-nav-link">Taveon LABS</a>
+      <a href="#additional-work" class="hud-nav-link">Additional Work</a>
+      <a href="#act-stack" class="hud-nav-link">Stack</a>
+      <a href="#act-contact" class="hud-nav-link">Contact</a>
+    </nav>
+
+    <div class="hud-right-group">
+      <div class="hud-progress-readout" aria-label="Scroll progress">
+        <span id="hud-scroll-pct">00%</span>
       </div>
-
-      <div class="hud-progress-track" aria-hidden="true">
-        <div id="hud-progress-bar" class="hud-progress-bar"></div>
-      </div>
-    </header>
-
-    <!-- Mobile Stark Editorial Menu Overlay (< 768px) -->
-    <div id="mobile-menu" class="mobile-menu" hidden role="dialog" aria-modal="true" aria-label="Navigation menu">
-      <div class="mobile-menu-header">
-        <span class="mono-micro">Navigation</span>
-        <button type="button" id="mobile-menu-close" class="mobile-menu-close">Close</button>
-      </div>
-      <nav class="mobile-menu-nav" aria-label="Mobile sections">
-        <a href="#act-digii" class="mobile-menu-link">Taveon LABS · Digii+</a>
-        <a href="#additional-work" class="mobile-menu-link">Additional Work</a>
-        <a href="#act-stack" class="mobile-menu-link">Engineering Stack</a>
-        <a href="#act-contact" class="mobile-menu-link">Contact</a>
-      </nav>
+      <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-expanded="false"
+        aria-controls="mobile-menu">
+        Menu
+      </button>
     </div>
 
-    <main id="smooth-content">
-      <!-- ACT 01: HERO ("THE STATEMENT") -->
-      <section id="act-hero" class="act-hero" aria-label="Introduction">
-        <div class="hero-inner">
-          <div class="hero-top-meta">
-            <div class="hero-role-stamp">
-              <img
-                src="/assets/taveon/taveon-white.png"
-                alt="Taveon LABS"
-                class="hero-taveon-mark"
-              />
-              <span class="hero-eyebrow" data-kinetic="tumbler">Software Developer</span>
-            </div>
-            <span class="hero-eyebrow hero-location" data-kinetic="tumbler">Gurugram, IN</span>
-          </div>
+    <div class="hud-progress-track" aria-hidden="true">
+      <div id="hud-progress-bar" class="hud-progress-bar"></div>
+    </div>
+  </header>
 
-          <div class="hero-center-block">
-            <h1 class="hero-display kinetic-title" data-kinetic="scrub-decode">
-              <span class="hero-line">SHUBHAM</span>
-              <span class="hero-line">BHARDWAJ</span>
-            </h1>
-            <p class="hero-statement hero-statement--mobile" data-kinetic="scrub-decode">
-              Software developer building apps under Taveon LABS — shipping Digii+ on Google Play alongside community web projects.
-            </p>
-          </div>
+  <!-- Mobile Stark Editorial Menu Overlay (< 768px) -->
+  <div id="mobile-menu" class="mobile-menu" hidden role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="mobile-menu-header">
+      <span class="mono-micro">Navigation</span>
+      <button type="button" id="mobile-menu-close" class="mobile-menu-close">Close</button>
+    </div>
+    <nav class="mobile-menu-nav" aria-label="Mobile sections">
+      <a href="#act-digii" class="mobile-menu-link">Taveon LABS · Digii+</a>
+      <a href="#additional-work" class="mobile-menu-link">Additional Work</a>
+      <a href="#act-stack" class="mobile-menu-link">Engineering Stack</a>
+      <a href="#act-contact" class="mobile-menu-link">Contact</a>
+    </nav>
+  </div>
 
-          <div class="hero-bottom-grid">
-            <p class="hero-statement hero-statement--desktop" data-kinetic="scrub-decode">
-              Software developer building apps under Taveon LABS — shipping Digii+ on Google Play alongside community web projects.
-            </p>
-            <div class="hero-actions">
-              <a href="#act-digii" class="editorial-btn editorial-btn--primary" data-kinetic="snap-decode">
-                <span data-decode-text>Explore Taveon LABS ↓</span>
-              </a>
-              <a href="#additional-work" class="editorial-btn" data-kinetic="snap-decode">
-                <span data-decode-text>Additional Work ↓</span>
-              </a>
-            </div>
-            <nav class="hero-mobile-ledger" aria-label="Quick project directory">
-              <a href="#act-digii" class="hero-ledger-row">
-                <span class="hero-ledger-idx" data-kinetic="tumbler">01</span>
-                <span class="hero-ledger-title" data-kinetic="snap-decode">Taveon LABS — Digii+</span>
-                <span class="hero-ledger-meta">Play Store ↓</span>
-              </a>
-              <a href="#additional-work" class="hero-ledger-row">
-                <span class="hero-ledger-idx" data-kinetic="tumbler">02</span>
-                <span class="hero-ledger-title" data-kinetic="snap-decode">Additional Work — Robothon 3.0</span>
-                <span class="hero-ledger-meta">Robotics Club ↓</span>
-              </a>
-            </nav>
+  <main id="smooth-content">
+    <!-- ACT 01: HERO ("THE STATEMENT") -->
+    <section id="act-hero" class="act-hero" aria-label="Introduction">
+      <div class="hero-inner">
+        <div class="hero-top-meta">
+          <div class="hero-role-stamp">
+            <img src="assets/taveon/taveon-white.png" alt="Taveon LABS" class="hero-taveon-mark" />
+            <span class="hero-eyebrow" data-kinetic="tumbler">Software Developer</span>
           </div>
+          <span class="hero-eyebrow hero-location" data-kinetic="tumbler">Gurugram, IN</span>
         </div>
-      </section>
 
-      <!-- ACT 02: TAVEON LABS -> DIGII+ -->
-      <section id="act-digii" class="act-dark-band act-digii" aria-label="Taveon LABS and Digii+"></section>
-
-      <!-- ACT 03: ADDITIONAL WORK (SCALABLE MULTI-SELECTOR) -->
-      <section id="additional-work" class="act-dark-band act-additional" aria-label="Additional Work"></section>
-
-      <!-- ACT 04 & ACT 05: WARM ALABASTER EDITORIAL FINALE -->
-      <div id="act-finale" class="alabaster-sheet">
-        <section id="act-stack" class="act-stack" aria-label="Engineering Stack"></section>
-        <footer id="act-contact" class="act-contact" aria-label="Contact"></footer>
-      </div>
-    </main>
-
-    <!-- Fullscreen Inspection Lightbox (Esc / Arrow / Swipe) -->
-    <div id="media-lightbox" class="media-lightbox" hidden role="dialog" aria-modal="true" aria-label="Image inspection">
-      <div class="lightbox-bar">
-        <div class="lightbox-meta-group">
-          <span id="lightbox-counter" class="mono-micro"></span>
-          <span id="lightbox-caption" class="lightbox-caption"></span>
+        <div class="hero-center-block">
+          <h1 class="hero-display kinetic-title" data-kinetic="scrub-decode">
+            <span class="hero-line">SHUBHAM</span>
+            <span class="hero-line">BHARDWAJ</span>
+          </h1>
+          <p class="hero-statement hero-statement--mobile" data-kinetic="scrub-decode">
+            Software developer building apps under Taveon LABS — shipping Digii+ on Google Play alongside community web
+            projects.
+          </p>
         </div>
-        <div class="lightbox-controls">
-          <button type="button" id="lightbox-prev" class="lightbox-nav-btn" aria-label="Previous image">←</button>
-          <button type="button" id="lightbox-next" class="lightbox-nav-btn" aria-label="Next image">→</button>
-          <button type="button" id="lightbox-close" class="lightbox-close">Close</button>
+
+        <div class="hero-bottom-grid">
+          <p class="hero-statement hero-statement--desktop" data-kinetic="scrub-decode">
+            Software developer building apps under Taveon LABS — shipping Digii+ on Google Play alongside community web
+            projects.
+          </p>
+          <div class="hero-actions">
+            <a href="#act-digii" class="editorial-btn editorial-btn--primary" data-kinetic="snap-decode">
+              <span data-decode-text>Explore Taveon LABS ↓</span>
+            </a>
+            <a href="#additional-work" class="editorial-btn" data-kinetic="snap-decode">
+              <span data-decode-text>Additional Work ↓</span>
+            </a>
+          </div>
+          <nav class="hero-mobile-ledger" aria-label="Quick project directory">
+            <a href="#act-digii" class="hero-ledger-row">
+              <span class="hero-ledger-idx" data-kinetic="tumbler">01</span>
+              <span class="hero-ledger-title" data-kinetic="snap-decode">Taveon LABS — Digii+</span>
+              <span class="hero-ledger-meta">Play Store ↓</span>
+            </a>
+            <a href="#additional-work" class="hero-ledger-row">
+              <span class="hero-ledger-idx" data-kinetic="tumbler">02</span>
+              <span class="hero-ledger-title" data-kinetic="snap-decode">Additional Work — Robothon 3.0</span>
+              <span class="hero-ledger-meta">Robotics Club ↓</span>
+            </a>
+          </nav>
         </div>
       </div>
-      <div id="lightbox-stage" class="lightbox-stage">
-        <img id="lightbox-img" alt="" class="lightbox-img" />
+    </section>
+
+    <!-- ACT 02: TAVEON LABS -> DIGII+ -->
+    <section id="act-digii" class="act-dark-band act-digii" aria-label="Taveon LABS and Digii+"></section>
+
+    <!-- ACT 03: ADDITIONAL WORK (SCALABLE MULTI-SELECTOR) -->
+    <section id="additional-work" class="act-dark-band act-additional" aria-label="Additional Work"></section>
+
+    <!-- ACT 04 & ACT 05: WARM ALABASTER EDITORIAL FINALE -->
+    <div id="act-finale" class="alabaster-sheet">
+      <section id="act-stack" class="act-stack" aria-label="Engineering Stack"></section>
+      <footer id="act-contact" class="act-contact" aria-label="Contact"></footer>
+    </div>
+  </main>
+
+  <!-- Fullscreen Inspection Lightbox (Esc / Arrow / Swipe) -->
+  <div id="media-lightbox" class="media-lightbox" hidden role="dialog" aria-modal="true" aria-label="Image inspection">
+    <div class="lightbox-bar">
+      <div class="lightbox-meta-group">
+        <span id="lightbox-counter" class="mono-micro"></span>
+        <span id="lightbox-caption" class="lightbox-caption"></span>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" id="lightbox-prev" class="lightbox-nav-btn" aria-label="Previous image">←</button>
+        <button type="button" id="lightbox-next" class="lightbox-nav-btn" aria-label="Next image">→</button>
+        <button type="button" id="lightbox-close" class="lightbox-close">Close</button>
       </div>
     </div>
+    <div id="lightbox-stage" class="lightbox-stage">
+      <img id="lightbox-img" alt="" class="lightbox-img" />
+    </div>
+  </div>
 
-    <script type="module" src="/src/main.ts"></script>
-  </body>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
 </html>
