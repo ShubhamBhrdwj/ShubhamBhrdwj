@@ -1,193 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" width="100%" role="img" aria-label="Taveon LABS — Digii+ on Google Play">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" role="img" aria-label="Taveon LABS — Digii+ on Google Play">
   <defs>
-    <radialGradient id="em-glow" cx="65%" cy="48%" r="58%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12" />
-      <stop offset="65%" stop-color="#040C09" stop-opacity="0.9" />
+    <radialGradient id="em-glow" cx="68%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14" />
+      <stop offset="68%" stop-color="#040C09" stop-opacity="0.92" />
       <stop offset="100%" stop-color="#040C09" stop-opacity="1" />
     </radialGradient>
     <pattern id="em-ht" width="6" height="6" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.1" fill="#10B981" fill-opacity="0.16" />
+      <circle cx="3" cy="3" r="1.1" fill="#10B981" fill-opacity="0.15" />
     </pattern>
-    <!-- Digii+ Colorful Sphere Mark -->
     <linearGradient id="sphere-g" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#38BDF8" />
       <stop offset="50%" stop-color="#10B981" />
       <stop offset="100%" stop-color="#F97316" />
     </linearGradient>
-    <clipPath id="reel-viewport"><rect x="614" y="302" width="762" height="476" /></clipPath>
+    <linearGradient id="emerald-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="reel-clip"><rect x="524" y="96" width="636" height="240" /></clipPath>
   </defs>
 
   <style>
     .display { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -0.04em; fill: #EFECE6; }
     .sans-b { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; fill: #EFECE6; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #D4D2CC; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.1em; fill: #7E8A85; }
-    .mono-em { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.1em; fill: #10B981; font-weight: 600; }
-    .conn-draw { stroke-dasharray: 150; stroke-dashoffset: 150; animation: drawLine 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
-    .reel-float { animation: reelDrift 9s ease-in-out infinite; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 0.12em; fill: #7E8A85; }
+    .mono-em { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 0.12em; fill: #10B981; font-weight: 600; }
+    .conn-draw { stroke-dasharray: 120; stroke-dashoffset: 120; animation: drawLine 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .beam { animation: beamMove 6.4s ease-in-out infinite; }
+    .reel-glide { animation: glideReel 9s ease-in-out infinite; }
     @keyframes drawLine { to { stroke-dashoffset: 0; } }
-    @keyframes reelDrift {
-      0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(-28px); }
-    }
+    @keyframes beamMove { 0%, 100% { transform: translateX(-220px); opacity: 0.25; } 50% { transform: translateX(980px); opacity: 0.9; } }
+    @keyframes glideReel { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-20px); } }
   </style>
 
-  <!-- Obsidian Emerald Background + Halftone Accent -->
-  <rect width="1440" height="820" fill="#040C09" />
-  <rect width="1440" height="820" fill="url(#em-glow)" />
-  <rect x="640" y="140" width="800" height="680" fill="url(#em-ht)" opacity="0.4" />
+  <!-- Obsidian Emerald Canvas -->
+  <rect width="1200" height="360" fill="#040C09" />
+  <rect width="1200" height="360" fill="url(#em-glow)" />
+  <rect x="520" y="54" width="680" height="306" fill="url(#em-ht)" opacity="0.45" />
+  <rect x="0" y="0" width="4" height="360" fill="#10B981" />
 
-  <!-- Top Studio Header Band (1:1 Website Mirror) -->
-  <g transform="translate(64, 58)" stroke="#EFECE6" stroke-width="1.8" fill="none" stroke-linecap="square">
-    <polyline points="8,4 2,11 8,18" />
-    <polyline points="11,15 19,5 27,15" />
-    <polyline points="30,4 36,11 30,18" />
+  <!-- Top Studio Header Strip (Status Only, Zero Fake Buttons) -->
+  <g transform="translate(48, 17)" stroke="#EFECE6" stroke-width="1.5" fill="none" stroke-linecap="square">
+    <polyline points="6,3 1,8 6,13" />
+    <polyline points="8,11 13,4 18,11" />
+    <polyline points="20,3 25,8 20,13" />
   </g>
-  <text x="122" y="66" font-size="20" class="sans-b">Taveon LABS</text>
-  <text x="122" y="90" font-size="15" font-style="italic" class="sans" opacity="0.88">Personal software studio where Digii+ is built and published</text>
+  <text x="86" y="30" font-size="14" class="sans-b">Taveon LABS</text>
+  <text x="192" y="30" font-size="13" font-style="italic" class="sans" opacity="0.82">Personal software studio where Digii+ is built and published</text>
 
-  <!-- Right Studio Outbound Links -->
-  <rect x="984" y="48" width="194" height="44" fill="none" stroke="#23332D" stroke-width="1" />
-  <text x="1081" y="75" text-anchor="middle" font-size="13" font-weight="500" class="sans">Taveon LABS Play Store ↗</text>
-  <rect x="1190" y="48" width="186" height="44" fill="none" stroke="#23332D" stroke-width="1" />
-  <text x="1283" y="75" text-anchor="middle" font-size="13" font-weight="500" class="sans">Taveon LABS LinkedIn ↗</text>
+  <circle cx="964" cy="26" r="3" fill="#10B981" />
+  <text x="978" y="30" class="mono-em">GOOGLE PLAY · LIVE</text>
 
-  <line x1="64" y1="122" x2="1376" y2="122" stroke="#1E2B26" stroke-width="1" />
+  <line x1="0" y1="52" x2="1200" y2="52" stroke="#182721" stroke-width="1" />
+  <rect x="0" y="51" width="240" height="1.5" fill="url(#emerald-beam)" class="beam" />
 
-  <!-- Spatial SVG L-Connector (Animated stroke-dashoffset) -->
-  <path d="M 84 122 L 84 152 L 188 152" fill="none" stroke="#10B981" stroke-opacity="0.75" stroke-width="1.2" class="conn-draw" />
-  <rect x="188" y="149" width="6" height="6" fill="#FF2E00" />
+  <!-- Animated Spatial SVG L-Connector (Taveon LABS -> Digii+) -->
+  <path d="M 60 52 L 60 76 L 138 76" fill="none" stroke="#10B981" stroke-opacity="0.78" stroke-width="1.2" class="conn-draw" />
+  <rect x="138" y="73" width="6" height="6" fill="#FF2E00" />
 
-  <!-- Emerald Left Nested Structural Line -->
-  <line x1="64" y1="168" x2="64" y2="758" stroke="#10B981" stroke-opacity="0.32" stroke-width="1" />
+  <!-- Nested Emerald Left Structural Line -->
+  <line x1="48" y1="90" x2="48" y2="326" stroke="#10B981" stroke-opacity="0.32" stroke-width="1" />
 
-  <!-- Left Sticky Column (38%) -->
-  <g transform="translate(100, 186)">
-    <!-- Digii+ Icon -->
-    <rect width="52" height="52" fill="#0B1829" stroke="#1E3A5F" stroke-width="1" />
-    <circle cx="26" cy="26" r="15" fill="url(#sphere-g)" />
-    <path d="M 26 26 L 26 37 M 26 29 L 19 23 M 26 28 L 33 22" stroke="#0B1829" stroke-width="1.8" fill="none" />
-    <text x="68" y="30" class="mono">FLAGSHIP RELEASE · GOOGLE PLAY</text>
+  <!-- Left Product Column -->
+  <g transform="translate(76, 98)">
+    <!-- Digii+ App Icon -->
+    <rect width="44" height="44" fill="#0B1829" stroke="#1E3A5F" stroke-width="1" />
+    <circle cx="22" cy="22" r="12" fill="url(#sphere-g)" />
+    <path d="M 22 22 L 22 31 M 22 24 L 16 19 M 22 23 L 28 18" stroke="#0B1829" stroke-width="1.6" fill="none" />
+    <text x="58" y="26" class="mono">FLAGSHIP RELEASE · GOOGLE PLAY</text>
 
-    <!-- Digii+ Display Headline -->
-    <text x="0" y="132" font-size="84" class="display">Digii+</text>
+    <text x="0" y="106" font-size="56" class="display">Digii+</text>
+    <text x="0" y="138" font-size="14" class="sans">Academic attendance tracking, marks analytics,</text>
+    <text x="0" y="158" font-size="14" class="sans">semester projections, and end-to-end QA.</text>
 
-    <!-- Summary -->
-    <text x="0" y="182" font-size="15.5" class="sans">Production mobile application published on Google</text>
-    <text x="0" y="206" font-size="15.5" class="sans">Play under Taveon LABS. Built around academic</text>
-    <text x="0" y="230" font-size="15.5" class="sans">attendance tracking, marks analytics, semester</text>
-    <text x="0" y="254" font-size="15.5" class="sans">projection workflows, and end-to-end QA verification.</text>
-
-    <!-- Capability Line -->
-    <line x1="0" y1="280" x2="458" y2="280" stroke="#1E2B26" stroke-width="1" />
-    <text x="0" y="305" class="mono">Android · Play Console · QA Verification</text>
-    <line x1="0" y1="322" x2="458" y2="322" stroke="#1E2B26" stroke-width="1" />
-
-    <!-- Primary Play Store CTA -->
-    <rect x="0" y="348" width="204" height="46" fill="#EFECE6" />
-    <text x="102" y="376" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#070709">View on Google Play ↗</text>
+    <line x1="0" y1="180" x2="404" y2="180" stroke="#182721" stroke-width="1" />
+    <text x="0" y="202" class="mono">ANDROID · PLAY CONSOLE · QA VERIFICATION</text>
+    <line x1="0" y1="216" x2="404" y2="216" stroke="#182721" stroke-width="1" />
+    <text x="0" y="238" class="mono-em">PACKAGE: com.maitri.mobile</text>
   </g>
 
-  <!-- Right Reel Column (62%) -->
-  <text x="614" y="220" class="mono-em">01 / 05</text>
-  <text x="678" y="220" class="mono">APP SCREENS · DRAG OR CLICK TO INSPECT</text>
+  <!-- Right Visual Reel (3 Clean Vector App Screens, Zero Fake Buttons) -->
+  <text x="524" y="82" class="mono-em">01 / 05</text>
+  <text x="586" y="82" class="mono">PRODUCTION APP SCREENS</text>
 
-  <!-- Prev / Next Reel Buttons -->
-  <rect x="1280" y="194" width="44" height="44" fill="none" stroke="#1E2B26" stroke-width="1" />
-  <text x="1302" y="221" text-anchor="middle" font-size="14" class="sans">←</text>
-  <rect x="1332" y="194" width="44" height="44" fill="none" stroke="#1E2B26" stroke-width="1" />
-  <text x="1354" y="221" text-anchor="middle" font-size="14" class="sans">→</text>
-
-  <!-- 2.2-Frame Editorial Screen Reel (Pure Vector App UI Recreations) -->
-  <g clip-path="url(#reel-viewport)">
-    <g class="reel-float">
+  <g clip-path="url(#reel-clip)">
+    <g class="reel-glide">
       <!-- Screen 01: Home -->
-      <g transform="translate(614, 304)">
-        <rect width="268" height="448" fill="#0B0E0D" stroke="#243830" stroke-width="1" />
-        <rect x="10" y="10" width="248" height="428" fill="#0F1722" />
-        <!-- App Bar -->
-        <circle cx="30" cy="32" r="9" fill="url(#sphere-g)" />
-        <text x="48" y="36" font-size="14" class="sans-b">Digii+</text>
-        <rect x="200" y="22" width="20" height="20" fill="none" stroke="#2A3E52" />
-        <rect x="226" y="22" width="20" height="20" fill="none" stroke="#2A3E52" />
-        <!-- Greeting Card -->
-        <rect x="20" y="56" width="228" height="82" rx="8" fill="#172230" stroke="#243447" />
-        <text x="34" y="78" font-size="10" class="sans">Good evening,</text>
-        <rect x="34" y="90" width="54" height="14" rx="4" fill="#223244" />
-        <text x="42" y="100" font-size="8" class="sans">Batch 2025</text>
-        <text x="34" y="120" font-size="9" fill="#94A3B8" font-family="-apple-system, sans-serif">B.Tech Computer Science</text>
-        <!-- Bright Emerald Attendance Card -->
-        <rect x="20" y="150" width="228" height="114" rx="10" fill="#0D9488" />
-        <text x="34" y="172" font-size="8.5" font-weight="700" fill="#CCFBF1" font-family="ui-monospace, monospace">OVERALL ATTENDANCE</text>
-        <text x="34" y="190" font-size="11" fill="#F0FDFA" font-family="-apple-system, sans-serif">Current semester</text>
-        <text x="34" y="228" font-size="30" font-weight="800" fill="#FFFFFF" font-family="-apple-system, sans-serif">92.17%</text>
-        <rect x="166" y="208" width="66" height="18" rx="9" fill="#0F766E" />
-        <text x="199" y="220" text-anchor="middle" font-size="8.5" fill="#ECFDF5" font-family="-apple-system, sans-serif">✓ On Track</text>
-        <rect x="34" y="242" width="200" height="5" rx="2.5" fill="#115E59" />
-        <rect x="34" y="242" width="184" height="5" rx="2.5" fill="#99F6E4" />
-        <!-- Schedule Block -->
-        <text x="20" y="292" font-size="12" class="sans-b">Today's Schedule</text>
-        <rect x="20" y="304" width="228" height="72" rx="8" fill="#172230" stroke="#243447" />
-        <text x="34" y="326" font-size="8.5" fill="#94A3B8" font-family="ui-monospace, monospace">10:00 AM - 11:55 AM</text>
-        <text x="34" y="346" font-size="10.5" class="sans-b">DATA ANALYTICS USING PYTHON</text>
-        <text x="34" y="362" font-size="8.5" fill="#64748B" font-family="-apple-system, sans-serif">CSE2101 · Practical</text>
-        <!-- Bottom Tabs -->
-        <rect x="20" y="388" width="228" height="40" rx="10" fill="#111C28" stroke="#223446" />
-        <text x="54" y="412" font-size="9" fill="#10B981" font-family="-apple-system, sans-serif">Home</text>
-        <text x="104" y="412" font-size="9" fill="#94A3B8" font-family="-apple-system, sans-serif">Attendance</text>
-        <text x="168" y="412" font-size="9" fill="#94A3B8" font-family="-apple-system, sans-serif">Marks</text>
-        <text x="210" y="412" font-size="9" fill="#94A3B8" font-family="-apple-system, sans-serif">More</text>
+      <g transform="translate(524, 102)">
+        <rect width="194" height="226" fill="#0B0E0D" stroke="#243830" stroke-width="1" />
+        <rect x="8" y="8" width="178" height="210" fill="#0F1722" />
+        <circle cx="22" cy="24" r="6" fill="url(#sphere-g)" />
+        <text x="34" y="27" font-size="10" class="sans-b">Digii+</text>
+        <rect x="16" y="40" width="162" height="68" rx="6" fill="#0D9488" />
+        <text x="24" y="54" font-size="6.5" font-weight="700" fill="#CCFBF1" font-family="ui-monospace, monospace">OVERALL ATTENDANCE</text>
+        <text x="24" y="82" font-size="22" font-weight="800" fill="#FFFFFF" font-family="-apple-system, sans-serif">92.17%</text>
+        <rect x="24" y="92" width="146" height="4" rx="2" fill="#115E59" />
+        <rect x="24" y="92" width="134" height="4" rx="2" fill="#99F6E4" />
+        <rect x="16" y="118" width="162" height="42" rx="6" fill="#172230" stroke="#243447" stroke-width="0.8" />
+        <text x="24" y="136" font-size="8" class="sans-b">DATA ANALYTICS USING PYTHON</text>
+        <text x="24" y="150" font-size="7" fill="#64748B" font-family="-apple-system, sans-serif">CSE2101 · Practical</text>
+        <rect x="16" y="168" width="162" height="38" rx="6" fill="#172230" stroke="#243447" stroke-width="0.8" />
+        <text x="24" y="186" font-size="8" class="sans-b">DIGITAL LOGIC DESIGN</text>
       </g>
-      <text x="614" y="770" class="mono">01</text>
-      <text x="642" y="770" font-size="13" font-weight="500" class="sans">Home</text>
 
       <!-- Screen 02: Attendance -->
-      <g transform="translate(906, 304)">
-        <rect width="268" height="448" fill="#0B0E0D" stroke="#243830" stroke-width="1" />
-        <rect x="10" y="10" width="248" height="428" fill="#0F1722" />
-        <circle cx="30" cy="32" r="9" fill="url(#sphere-g)" />
-        <text x="48" y="36" font-size="14" class="sans-b">Digii+</text>
-        <text x="20" y="72" font-size="18" class="sans-b">Attendance</text>
-        <text x="20" y="90" font-size="10" fill="#94A3B8" font-family="-apple-system, sans-serif">Current semester</text>
-        <rect x="20" y="102" width="228" height="96" rx="10" fill="#0D9488" />
-        <text x="34" y="124" font-size="8.5" font-weight="700" fill="#CCFBF1" font-family="ui-monospace, monospace">OVERALL ATTENDANCE</text>
-        <text x="34" y="160" font-size="28" font-weight="800" fill="#FFFFFF" font-family="-apple-system, sans-serif">92.17%</text>
-        <rect x="34" y="176" width="200" height="5" rx="2.5" fill="#115E59" />
-        <rect x="34" y="176" width="184" height="5" rx="2.5" fill="#99F6E4" />
-        <!-- Search & Filter Chips -->
-        <rect x="20" y="212" width="228" height="28" rx="6" fill="#172230" stroke="#243447" />
-        <text x="34" y="230" font-size="9" fill="#64748B" font-family="-apple-system, sans-serif">Search subject or code...</text>
-        <rect x="20" y="250" width="48" height="20" rx="10" fill="#10B981" fill-opacity="0.2" stroke="#10B981" />
-        <text x="44" y="263" text-anchor="middle" font-size="8.5" fill="#6EE7B7" font-family="-apple-system, sans-serif">All (8)</text>
-        <rect x="74" y="250" width="56" height="20" rx="10" fill="#172230" />
-        <text x="102" y="263" text-anchor="middle" font-size="8.5" fill="#94A3B8" font-family="-apple-system, sans-serif">Safe (8)</text>
-        <!-- Enrolled Course Card -->
-        <rect x="20" y="284" width="228" height="134" rx="8" fill="#172230" stroke="#243447" />
-        <text x="34" y="308" font-size="11" class="sans-b">DATA ANALYTICS USING</text>
-        <text x="34" y="324" font-size="11" class="sans-b">PYTHON</text>
-        <rect x="184" y="294" width="52" height="20" rx="6" fill="#065F46" />
-        <text x="210" y="307" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6EE7B7" font-family="-apple-system, sans-serif">94.74%</text>
-        <text x="34" y="352" font-size="9" fill="#94A3B8" font-family="-apple-system, sans-serif">36/38 classes · Can bunk 10</text>
-        <text x="34" y="376" font-size="9" fill="#34D399" font-family="-apple-system, sans-serif">Lecture: 96.15% (25/26)</text>
-        <text x="34" y="396" font-size="9" fill="#34D399" font-family="-apple-system, sans-serif">Practical: 91.67% (11/12)</text>
+      <g transform="translate(734, 102)">
+        <rect width="194" height="226" fill="#0B0E0D" stroke="#243830" stroke-width="1" />
+        <rect x="8" y="8" width="178" height="210" fill="#0F1722" />
+        <text x="16" y="28" font-size="12" class="sans-b">Attendance</text>
+        <rect x="16" y="40" width="162" height="58" rx="6" fill="#0D9488" />
+        <text x="24" y="76" font-size="20" font-weight="800" fill="#FFFFFF" font-family="-apple-system, sans-serif">92.17%</text>
+        <rect x="16" y="108" width="44" height="16" rx="8" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-width="0.7" />
+        <text x="38" y="119" text-anchor="middle" font-size="7" fill="#6EE7B7" font-family="-apple-system, sans-serif">All (8)</text>
+        <rect x="16" y="134" width="162" height="72" rx="6" fill="#172230" stroke="#243447" stroke-width="0.8" />
+        <text x="24" y="154" font-size="8.5" class="sans-b">94.74% · Safe</text>
+        <text x="24" y="172" font-size="7.5" fill="#34D399" font-family="-apple-system, sans-serif">Lecture: 96.15% (25/26)</text>
+        <text x="24" y="188" font-size="7.5" fill="#34D399" font-family="-apple-system, sans-serif">Practical: 91.67% (11/12)</text>
       </g>
-      <text x="906" y="770" class="mono">02</text>
-      <text x="934" y="770" font-size="13" font-weight="500" class="sans">Attendance</text>
 
-      <!-- Screen 03: Marks (Peeking right edge) -->
-      <g transform="translate(1198, 304)">
-        <rect width="268" height="448" fill="#0B0E0D" stroke="#243830" stroke-width="1" />
-        <rect x="10" y="10" width="248" height="428" fill="#0F1722" />
-        <text x="20" y="72" font-size="18" class="sans-b">Marks</text>
-        <rect x="20" y="102" width="228" height="96" rx="10" fill="#0D9488" />
-        <text x="34" y="124" font-size="8.5" font-weight="700" fill="#CCFBF1" font-family="ui-monospace, monospace">OVERALL ACADEMIC</text>
-        <rect x="20" y="212" width="228" height="28" rx="6" fill="#172230" />
-        <rect x="20" y="284" width="228" height="134" rx="8" fill="#172230" />
+      <!-- Screen 03: Marks -->
+      <g transform="translate(944, 102)">
+        <rect width="194" height="226" fill="#0B0E0D" stroke="#243830" stroke-width="1" />
+        <rect x="8" y="8" width="178" height="210" fill="#0F1722" />
+        <text x="16" y="28" font-size="12" class="sans-b">Marks</text>
+        <rect x="16" y="40" width="162" height="58" rx="6" fill="#0D9488" />
+        <text x="24" y="60" font-size="7" font-weight="700" fill="#CCFBF1" font-family="ui-monospace, monospace">ASSESSMENTS</text>
+        <rect x="16" y="108" width="162" height="44" rx="6" fill="#172230" stroke="#243447" stroke-width="0.8" />
+        <rect x="16" y="160" width="162" height="44" rx="6" fill="#172230" stroke="#243447" stroke-width="0.8" />
       </g>
-      <text x="1198" y="770" class="mono">03</text>
-      <text x="1226" y="770" font-size="13" font-weight="500" class="sans">Marks</text>
+
+      <!-- Screen 04: Projection (Peeking edge) -->
+      <g transform="translate(1154, 102)">
+        <rect width="194" height="226" fill="#0B0E0D" stroke="#243830" stroke-width="1" />
+        <rect x="8" y="8" width="178" height="210" fill="#0F1722" />
+      </g>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="1439" height="819" fill="none" stroke="#182721" />
+  <rect x="0.5" y="0.5" width="1199" height="359" fill="none" stroke="#182721" />
 </svg>

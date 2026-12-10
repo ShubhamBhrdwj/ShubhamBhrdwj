@@ -1,73 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 680" width="100%" role="img" aria-label="Contact &amp; Direct Email — Warm Alabaster Sheet">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" role="img" aria-label="Contact &amp; Direct Email — Warm Alabaster Sheet">
   <style>
     .display { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -0.04em; fill: #0B0B0C; }
-    .row-lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 38px; letter-spacing: -0.03em; fill: #0B0B0C; }
-    .invite { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; fill: #55555D; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; fill: #55555D; }
-    .arrow { font-family: -apple-system, sans-serif; font-size: 20px; fill: #0B0B0C; }
-    .email-val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.02em; fill: #0B0B0C; }
-
-    .copy-box { animation: copyFlash 5.5s ease-in-out infinite; }
-    .copy-txt { animation: copyTxtSwap 5.5s ease-in-out infinite; font-family: ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: 0.08em; font-weight: 600; fill: #F2EFE9; }
-    .row-sweep { animation: rowPulse 8s ease-in-out infinite; }
-
-    @keyframes copyFlash {
-      0%, 62%, 100% { fill: #0B0B0C; }
-      68%, 92% { fill: #FF2E00; }
-    }
-    @keyframes rowPulse {
-      0%, 80%, 100% { fill-opacity: 0; }
-      84%, 94% { fill-opacity: 0.045; }
-    }
+    .invite { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14.5px; fill: #55555D; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.1em; fill: #55555D; }
+    .email-val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em; fill: #0B0B0C; }
+    .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
   </style>
 
   <!-- Warm Alabaster Sheet -->
-  <rect width="1440" height="680" fill="#F2EFE9" />
-  <rect x="0.5" y="0.5" width="1439" height="679" fill="none" stroke="#D8D3CA" />
+  <rect width="1200" height="220" fill="#F2EFE9" />
+  <rect x="0.5" y="0.5" width="1199" height="219" fill="none" stroke="#D8D3CA" />
 
-  <!-- Header -->
-  <text x="64" y="96" font-size="52" class="display">Contact</text>
-  <text x="64" y="130" class="invite">Open to software engineering roles, mobile builds, and collaborative web projects.</text>
+  <!-- Contact Header -->
+  <text x="48" y="72" font-size="40" class="display">Contact</text>
+  <text x="48" y="102" class="invite">Open to software engineering roles, mobile builds, and collaborative web projects.</text>
 
-  <!-- 4 Full-Width Architectural Link Rows -->
-  <line x1="64" y1="158" x2="1376" y2="158" stroke="#D8D3CA" stroke-width="1" />
-
-  <!-- Row 1: GitHub -->
-  <rect x="64" y="158" width="1312" height="84" fill="#0B0B0C" class="row-sweep" />
-  <text x="80" y="212" class="row-lbl">GitHub</text>
-  <text x="1312" y="205" text-anchor="end" class="mono">github.com/ShubhamBhrdwj</text>
-  <text x="1352" y="207" text-anchor="end" class="arrow">↗</text>
-  <line x1="64" y1="242" x2="1376" y2="242" stroke="#D8D3CA" stroke-width="1" />
-
-  <!-- Row 2: LinkedIn -->
-  <text x="80" y="296" class="row-lbl">LinkedIn</text>
-  <text x="1312" y="289" text-anchor="end" class="mono">linkedin.com/in/mr-shubham-bhardwaj</text>
-  <text x="1352" y="291" text-anchor="end" class="arrow">↗</text>
-  <line x1="64" y1="326" x2="1376" y2="326" stroke="#D8D3CA" stroke-width="1" />
-
-  <!-- Row 3: Taveon LABS Play Store -->
-  <text x="80" y="380" class="row-lbl">Taveon LABS — Play Store</text>
-  <text x="1312" y="373" text-anchor="end" class="mono">Google Play Developer Console</text>
-  <text x="1352" y="375" text-anchor="end" class="arrow">↗</text>
-  <line x1="64" y1="410" x2="1376" y2="410" stroke="#D8D3CA" stroke-width="1" />
-
-  <!-- Row 4: Taveon LABS LinkedIn -->
-  <text x="80" y="464" class="row-lbl">Taveon LABS — LinkedIn</text>
-  <text x="1312" y="457" text-anchor="end" class="mono">linkedin.com/company/taveon-labs</text>
-  <text x="1352" y="459" text-anchor="end" class="arrow">↗</text>
-  <line x1="64" y1="494" x2="1376" y2="494" stroke="#D8D3CA" stroke-width="1" />
-
-  <!-- Prominent Dedicated Email Action Block -->
-  <rect x="64" y="524" width="1312" height="92" fill="#EAE6DF" stroke="#0B0B0C" stroke-width="1" />
-  <text x="92" y="558" class="mono">DIRECT EMAIL</text>
-  <text x="92" y="592" class="email-val">shubhamshout2007@gmail.com</text>
-
-  <rect x="1032" y="544" width="160" height="52" class="copy-box" />
-  <text x="1112" y="574" text-anchor="middle" class="copy-txt">COPY EMAIL</text>
-
-  <rect x="1204" y="544" width="144" height="52" fill="none" stroke="#0B0B0C" stroke-width="1" />
-  <text x="1276" y="575" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#0B0B0C">Open Mail App ↗</text>
-
-  <!-- Footer Colophon -->
-  <text x="64" y="654" class="mono">© 2026 Shubham Bhardwaj · Gurugram, IN</text>
+  <!-- Direct Email Strip (Zero Fake Non-Clickable Buttons) -->
+  <rect x="48" y="126" width="1104" height="58" fill="#EAE6DF" stroke="#0B0B0C" stroke-width="1" />
+  <circle cx="72" cy="155" r="3.5" fill="#FF2E00" class="pulse" />
+  <text x="88" y="159" class="mono">DIRECT EMAIL</text>
+  <text x="234" y="161" class="email-val">shubhamshout2007@gmail.com</text>
+  <text x="1128" y="159" text-anchor="end" class="mono">© 2026 SHUBHAM BHARDWAJ · GURUGRAM, IN</text>
 </svg>
