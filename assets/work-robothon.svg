@@ -1,52 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="100%" role="img" aria-label="Additional Work — Robotics Club Robothon 3.0">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 228" width="100%" role="img" aria-label="Additional Work — Robotics Club Robothon 3.0">
   <defs>
     <linearGradient id="ember-beam" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#EA580C" stop-opacity="0" />
-      <stop offset="50%" stop-color="#EA580C" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#EA580C" stop-opacity="0.95" />
       <stop offset="100%" stop-color="#EA580C" stop-opacity="0" />
     </linearGradient>
-    <radialGradient id="ember-wash" cx="92%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.12" />
+    <radialGradient id="ember-wash" cx="84%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.15" />
       <stop offset="100%" stop-color="#0B0807" stop-opacity="0" />
     </radialGradient>
   </defs>
 
   <style>
     .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -0.04em; fill: #EFECE6; }
-    .val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 600; font-size: 14px; fill: #EFECE6; }
-    .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14.5px; fill: #B0A6A2; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.14em; fill: #8C7F79; }
-    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; letter-spacing: 0.13em; fill: #EA580C; }
+    .body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #B0A6A2; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 0.14em; fill: #8C7F79; }
+    .mono-hi { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 0.14em; fill: #EFECE6; font-weight: 600; }
+    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.13em; fill: #EA580C; font-weight: 600; }
     .beam { animation: beamMove 7.2s ease-in-out infinite; }
     @keyframes beamMove {
-      0%, 100% { transform: translateX(980px); opacity: 0.2; }
-      50% { transform: translateX(-220px); opacity: 0.9; }
+      0%, 100% { transform: translateX(980px); opacity: 0.25; }
+      50% { transform: translateX(-220px); opacity: 0.95; }
     }
   </style>
 
-  
-  <rect width="1200" height="196" fill="#0B0807" />
-  <rect width="1200" height="196" fill="url(#ember-wash)" />
-  <rect x="0" y="0" width="4" height="196" fill="#EA580C" />
-  <rect x="0.5" y="0.5" width="1199" height="195" fill="none" stroke="#2B1F1A" />
+  <rect width="1200" height="228" fill="#0B0807" />
+  <rect width="1200" height="228" fill="url(#ember-wash)" />
+  <rect x="0" y="0" width="4" height="228" fill="#EA580C" />
+  <rect x="0.5" y="0.5" width="1199" height="227" fill="none" stroke="#2B1F1A" />
+
+  <!-- Top Selector Rail (Mirrors website's scalable Additional Work rail) -->
+  <rect x="4" y="0" width="1196" height="44" fill="#0E0A08" />
   <line x1="0" y1="44" x2="1200" y2="44" stroke="#241915" />
   <rect x="0" y="43" width="240" height="1.5" fill="url(#ember-beam)" class="beam" />
 
-  
-  <text x="48" y="27" class="mono">02  ·  ADDITIONAL WORK  ·  ROBOTICS CLUB</text>
-  <circle cx="998" cy="23" r="3.5" fill="#EA580C" />
-  <text x="1012" y="27" class="tag">VIEW REPOSITORY ↗</text>
+  <!-- Active Tab 01 -->
+  <rect x="4" y="0" width="332" height="44" fill="#EA580C" fill-opacity="0.1" />
+  <rect x="4" y="42" width="332" height="2" fill="#EA580C" />
+  <text x="26" y="26" class="tag">01</text>
+  <text x="52" y="26" class="mono-hi">ROBOTHON 3.0</text>
+  <text x="178" y="26" class="mono">·  ROBOTICS CLUB</text>
+  <line x1="336" y1="0" x2="336" y2="44" stroke="#241915" />
 
-  
-  <text x="48" y="102" font-size="44" class="title">ROBOTHON 3.0</text>
-  <text x="48" y="132" class="body">Event web platform built as a volunteer developer for the Robotics Club flagship event.</text>
-  <text x="48" y="153" class="body">Engineered responsive desktop and mobile competition interfaces, portal views, and deployment.</text>
-  <text x="48" y="179" class="mono">RESPONSIVE ARCHITECTURE  ·  FRONTEND ENGINEERING  ·  WEB DEPLOYMENT</text>
+  <text x="990" y="26" class="mono">01 / 01</text>
+  <text x="1164" y="26" text-anchor="end" class="tag">VIEW REPOSITORY ↗</text>
 
-  
-  <text x="1152" y="88" text-anchor="end" class="mono">ORGANIZATION</text>
-  <text x="1152" y="107" text-anchor="end" class="val">Robotics Club</text>
+  <!-- Left Editorial Copy -->
+  <text x="48" y="78" class="tag">01  ·  ROBOTICS CLUB  ·  EVENT WEB PLATFORM</text>
+  <text x="48" y="122" font-size="42" class="title">ROBOTHON 3.0</text>
+  <text x="48" y="150" class="body">Event web platform engineered as Volunteer Web Developer for the</text>
+  <text x="48" y="170" class="body">Robotics Club flagship competition — responsive views &amp; deployment.</text>
+  <text x="48" y="202" class="mono">RESPONSIVE ARCHITECTURE  ·  FRONTEND ENGINEERING  ·  DEPLOYMENT</text>
 
-  <text x="1152" y="138" text-anchor="end" class="mono">ROLE</text>
-  <text x="1152" y="157" text-anchor="end" class="val">Volunteer Web Developer</text>
+  <!-- Right Layered Desktop (84%) + Bottom-Right Mobile Schematic Lockup -->
+  <g transform="translate(816, 62)">
+    <!-- Desktop 1440x900 Plate -->
+    <rect width="290" height="148" fill="#120B08" stroke="#3D2820" stroke-width="1" />
+    <rect x="0" y="0" width="290" height="16" fill="#180F0B" />
+    <line x1="0" y1="16" x2="290" y2="16" stroke="#3D2820" stroke-width="0.8" />
+    <text x="8" y="11" font-family="ui-monospace, Menlo, monospace" font-size="6.5" fill="#8C7F79">DESKTOP · 1440×900</text>
+    <text x="282" y="11" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="6.5" fill="#8C7F79">ROBOTHON-3.0</text>
+
+    <!-- Stylized Geometric Robot Head Center Emblem -->
+    <polygon points="145,36 168,52 162,92 145,104 128,92 122,52" fill="#2A160D" stroke="#EA580C" stroke-width="1.2" />
+    <rect x="132" y="64" width="26" height="8" fill="#0B0807" />
+    <line x1="136" y1="68" x2="142" y2="68" stroke="#EFECE6" stroke-width="1.4" />
+    <line x1="148" y1="68" x2="154" y2="68" stroke="#EFECE6" stroke-width="1.4" />
+    <rect x="116" y="116" width="58" height="14" fill="#EA580C" />
+    <text x="145" y="125" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="6" font-weight="700" fill="#0B0807">ENTER →</text>
+
+    <!-- Layered Bottom-Right Mobile 390x844 Plate -->
+    <g transform="translate(274, 34)">
+      <rect x="-4" y="-4" width="76" height="122" fill="#070504" opacity="0.7" />
+      <rect width="72" height="118" fill="#0E0907" stroke="#6B4435" stroke-width="1" />
+      <rect width="72" height="13" fill="#170E0A" />
+      <line x1="0" y1="13" x2="72" y2="13" stroke="#6B4435" stroke-width="0.8" />
+      <text x="6" y="9" font-family="ui-monospace, Menlo, monospace" font-size="5.5" fill="#EFECE6">MOBILE</text>
+      <text x="36" y="42" text-anchor="middle" font-family="-apple-system, sans-serif" font-weight="800" font-size="7.5" fill="#EFECE6">ROBOTHON</text>
+      <rect x="8" y="54" width="56" height="44" fill="#18100C" stroke="#3D2820" stroke-width="0.7" />
+      <rect x="14" y="60" width="44" height="8" fill="#EA580C" />
+      <rect x="14" y="74" width="44" height="6" fill="#2A1C16" />
+      <rect x="14" y="84" width="44" height="8" fill="#EA580C" fill-opacity="0.8" />
+    </g>
+  </g>
 </svg>

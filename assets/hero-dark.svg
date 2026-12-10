@@ -1,14 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="100%" role="img" aria-label="Shubham Bhardwaj — Software Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="100%" role="img" aria-label="Shubham Bhardwaj — Software Developer | Taveon LABS">
   <defs>
     <filter id="obsidian-wave" x="-10%" y="-10%" width="120%" height="120%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.007 0.04" numOctaves="2" seed="7" result="noise">
-        <animate attributeName="baseFrequency" values="0.007 0.04;0.010 0.05;0.007 0.04" dur="11s" repeatCount="indefinite" />
+      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.036" numOctaves="2" seed="9" result="noise">
+        <animate attributeName="baseFrequency" values="0.006 0.036;0.009 0.048;0.006 0.036" dur="12s" repeatCount="indefinite" />
       </feTurbulence>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="16" xChannelSelector="R" yChannelSelector="G" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="18" xChannelSelector="R" yChannelSelector="G" />
     </filter>
 
+    <!-- Ordered Micro-Halftone Specular Crest Pattern -->
+    <pattern id="halftone-crest" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.15" fill="#EFECE6" fill-opacity="0.24" />
+    </pattern>
+
     <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#EFECE6" stop-opacity="0.14" />
+      <stop offset="0%" stop-color="#EFECE6" stop-opacity="0.16" />
       <stop offset="55%" stop-color="#EFECE6" stop-opacity="0.03" />
       <stop offset="100%" stop-color="#070709" stop-opacity="0" />
     </linearGradient>
@@ -20,10 +25,13 @@
     </linearGradient>
 
     <clipPath id="clip-line-1">
-      <rect x="56" y="74" width="1088" height="84" />
+      <rect x="56" y="72" width="760" height="86" />
     </clipPath>
     <clipPath id="clip-line-2">
-      <rect x="56" y="150" width="1088" height="84" />
+      <rect x="56" y="150" width="760" height="86" />
+    </clipPath>
+    <clipPath id="crest-band">
+      <path d="M-40 218 Q 280 180, 620 216 T 1240 202 L 1240 264 Q 880 278, 560 250 T -40 260 Z" />
     </clipPath>
   </defs>
 
@@ -36,19 +44,27 @@
     }
     .mono {
       font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
-      font-size: 11.5px;
+      font-size: 11px;
       letter-spacing: 0.14em;
       fill: #8E8E98;
     }
     .mono-bright {
       font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
-      font-size: 11.5px;
+      font-size: 11px;
       letter-spacing: 0.14em;
       fill: #EFECE6;
+      font-weight: 600;
+    }
+    .mono-red {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      fill: #FF2E00;
+      font-weight: 600;
     }
     .sub {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 14.5px;
+      font-size: 14px;
       fill: #A8A8B2;
     }
     .reveal-1 { animation: slideUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
@@ -56,15 +72,16 @@
     .shutter { animation: shutterWipe 1.05s cubic-bezier(0.77, 0, 0.175, 1) forwards; }
     .scan-line { animation: scanSweep 6s ease-in-out infinite; }
     .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+    .reticle-spin { animation: diamondBreath 8s ease-in-out infinite; transform-origin: 950px 158px; }
     @keyframes slideUp {
-      from { transform: translateY(74px); opacity: 0; }
+      from { transform: translateY(78px); opacity: 0; }
       to { transform: translateY(0); opacity: 1; }
     }
     @keyframes shutterWipe {
       0% { transform: scaleX(0); transform-origin: 56px 0; }
       45% { transform: scaleX(1); transform-origin: 56px 0; }
-      46% { transform-origin: 536px 0; }
-      100% { transform: scaleX(0); transform-origin: 536px 0; }
+      46% { transform-origin: 540px 0; }
+      100% { transform: scaleX(0); transform-origin: 540px 0; }
     }
     @keyframes scanSweep {
       0%, 100% { transform: translateX(-280px); opacity: 0.2; }
@@ -74,31 +91,58 @@
       0%, 100% { opacity: 1; }
       50% { opacity: 0.25; }
     }
+    @keyframes diamondBreath {
+      0%, 100% { transform: rotate(45deg) scale(1); opacity: 0.28; }
+      50% { transform: rotate(45deg) scale(1.16); opacity: 0.52; }
+    }
   </style>
 
-  
-  <rect width="1200" height="310" fill="#070709" />
+  <!-- Deep Obsidian Canvas -->
+  <rect width="1200" height="326" fill="#070709" />
 
-  
-  <g filter="url(#obsidian-wave)" opacity="0.85">
-    <path d="M-40 226 Q 280 188, 600 222 T 1240 212 L 1240 330 L -40 330 Z" fill="url(#water-grad)" />
-    <path d="M-40 250 Q 340 222, 700 252 T 1240 244" fill="none" stroke="#EFECE6" stroke-opacity="0.14" stroke-width="1.2" />
-    <path d="M-40 272 Q 300 250, 660 274 T 1240 266" fill="none" stroke="#FF2E00" stroke-opacity="0.22" stroke-width="0.9" />
+  <!-- Liquid Obsidian Wave + Halftone Specular Crest Band -->
+  <g filter="url(#obsidian-wave)" opacity="0.9">
+    <path d="M-40 228 Q 280 188, 620 222 T 1240 208 L 1240 340 L -40 340 Z" fill="url(#water-grad)" />
+    <g clip-path="url(#crest-band)">
+      <rect x="-40" y="170" width="1280" height="120" fill="url(#halftone-crest)" />
+    </g>
+    <path d="M-40 248 Q 340 220, 700 250 T 1240 242" fill="none" stroke="#EFECE6" stroke-opacity="0.18" stroke-width="1.2" />
+    <path d="M-40 272 Q 300 250, 660 274 T 1240 264" fill="none" stroke="#FF2E00" stroke-opacity="0.28" stroke-width="0.9" />
   </g>
 
-  
-  <rect x="0.5" y="0.5" width="1199" height="309" fill="none" stroke="#222228" />
+  <!-- Spatial Vector Reticles & Datum Marks -->
+  <g stroke="#EFECE6" stroke-opacity="0.16" stroke-width="1" fill="none">
+    <!-- Top-right corner bracket -->
+    <polyline points="824,84 824,70 838,70" />
+    <!-- Bottom-left reticle crosshair -->
+    <line x1="806" y1="226" x2="822" y2="226" />
+    <line x1="814" y1="218" x2="814" y2="234" />
+    <!-- Breathing WD2 diamond reticle -->
+    <rect x="928" y="136" width="44" height="44" stroke="#FF2E00" stroke-opacity="0.55" class="reticle-spin" />
+    <line x1="896" y1="158" x2="916" y2="158" stroke="#EFECE6" stroke-opacity="0.26" />
+    <line x1="984" y1="158" x2="1004" y2="158" stroke="#EFECE6" stroke-opacity="0.26" />
+  </g>
+
+  <!-- Architectural Perimeter & Rail -->
+  <rect x="0.5" y="0.5" width="1199" height="325" fill="none" stroke="#222228" />
   <line x1="0" y1="50" x2="1200" y2="50" stroke="#1C1C22" stroke-width="1" />
-  <line x1="0" y1="258" x2="1200" y2="258" stroke="#1C1C22" stroke-width="1" />
+  <line x1="0" y1="274" x2="1200" y2="274" stroke="#1C1C22" stroke-width="1" />
   <rect x="0" y="49" width="280" height="2" fill="url(#scan-grad)" class="scan-line" />
 
-  
-  <text x="56" y="30" class="mono-bright">SOFTWARE DEVELOPER</text>
-  <text x="242" y="30" class="mono">·  TAVEON LABS</text>
-  <circle cx="1010" cy="26" r="3" fill="#FF2E00" class="pulse-dot" />
-  <text x="1024" y="30" class="mono">GURUGRAM, IN</text>
+  <!-- Top Telemetry Strip with Geometric Taveon Crest Mark -->
+  <g transform="translate(56, 17)" stroke="#EFECE6" stroke-width="1.6" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <polyline points="6,4 1,9 6,14" />
+    <polyline points="8,12 13,5 18,12" />
+    <polyline points="20,4 25,9 20,14" />
+  </g>
+  <text x="92" y="30" class="mono-bright">SOFTWARE DEVELOPER</text>
+  <text x="276" y="30" class="mono">·  TAVEON LABS</text>
+  <circle cx="888" cy="26" r="3" fill="#FF2E00" class="pulse-dot" />
+  <text x="902" y="30" class="mono">GURUGRAM, IN</text>
+  <rect x="1034" y="14" width="110" height="22" fill="#EFECE6" />
+  <text x="1089" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.12em" fill="#070709">PORTFOLIO ↗</text>
 
-  
+  <!-- Monumental Split-Line Display Name -->
   <g clip-path="url(#clip-line-1)">
     <text x="56" y="142" font-size="78" class="display reveal-1">SHUBHAM</text>
   </g>
@@ -106,17 +150,18 @@
     <text x="56" y="218" font-size="78" class="display reveal-2">BHARDWAJ</text>
   </g>
 
-  
-  <rect x="56" y="152" width="480" height="3.5" fill="#EFECE6" class="shutter" />
+  <!-- Watch Dogs 2 Solid-Block Shutter Wipe Bar -->
+  <rect x="56" y="152" width="484" height="3.5" fill="#EFECE6" class="shutter" />
   <rect x="56" y="152" width="18" height="3.5" fill="#FF2E00" class="shutter" />
 
-  
-  <text x="1144" y="144" text-anchor="end" class="mono">PRIMARY STUDIO</text>
-  <text x="1144" y="166" text-anchor="end" font-size="16" class="display">Taveon LABS — Digii+</text>
-  <text x="1144" y="198" text-anchor="end" class="mono">ADDITIONAL WORK</text>
-  <text x="1144" y="220" text-anchor="end" font-size="16" class="display">Robotics Club — Robothon 3.0</text>
+  <!-- Right-Side Architectural Index Callouts -->
+  <text x="1144" y="128" text-anchor="end" class="mono-red">01  ·  PRIMARY STUDIO</text>
+  <text x="1144" y="150" text-anchor="end" font-size="16" class="display">Taveon LABS — Digii+</text>
+  <line x1="990" y1="168" x2="1144" y2="168" stroke="#222228" stroke-width="1" />
+  <text x="1144" y="192" text-anchor="end" class="mono-red">02  ·  ADDITIONAL WORK</text>
+  <text x="1144" y="214" text-anchor="end" font-size="16" class="display">Robotics Club — Robothon 3.0</text>
 
-  
-  <text x="56" y="289" class="sub">Building Android apps under Taveon LABS and shipping community web platforms.</text>
-  <text x="1144" y="289" text-anchor="end" class="mono">GITHUB.COM/SHUBHAMBHRDWJ</text>
+  <!-- Bottom Editorial Positioning & Live Site URL -->
+  <text x="56" y="304" class="sub">Building Android apps under Taveon LABS and shipping community web platforms.</text>
+  <text x="1144" y="304" text-anchor="end" class="mono">SHUBHAMBHRDWJ.GITHUB.IO/SHUBHAMBHRDWJ</text>
 </svg>

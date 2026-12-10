@@ -1,9 +1,11 @@
 <!-- Hero + Kinetic Marquee (Auto-switches between Dark & Light GitHub themes) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Shubham Bhardwaj — Software Developer" src="./assets/hero-dark.svg" width="100%" />
-</picture>
+<a href="https://shubhambhrdwj.github.io/ShubhamBhrdwj/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Shubham Bhardwaj — Software Developer | Taveon LABS" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</a>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/marquee-light.svg" />
@@ -13,6 +15,8 @@
 <!-- Architectural Quick-Jump Bar -->
 <div align="center">
   <br />
+  <a href="https://shubhambhrdwj.github.io/ShubhamBhrdwj/"><kbd>&nbsp;PORTFOLIO ↗&nbsp;</kbd></a>
+  &nbsp;
   <a href="#taveon-labs"><kbd>&nbsp;01 · TAVEON LABS&nbsp;</kbd></a>
   &nbsp;
   <a href="#additional-work"><kbd>&nbsp;02 · ADDITIONAL WORK&nbsp;</kbd></a>
@@ -22,10 +26,6 @@
   <a href="#engineering-stack"><kbd>&nbsp;04 · STACK&nbsp;</kbd></a>
   &nbsp;
   <a href="#channels"><kbd>&nbsp;05 · CHANNELS&nbsp;</kbd></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.maitri.mobile"><kbd>&nbsp;DIGII+ ↗&nbsp;</kbd></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/mr-shubham-bhardwaj/"><kbd>&nbsp;LINKEDIN ↗&nbsp;</kbd></a>
 </div>
 
 <br />
@@ -34,7 +34,7 @@
 
 <a id="taveon-labs"></a>
 
-#### `01` &nbsp; TAVEON LABS &nbsp;—&nbsp; <sub>SHIPPED APPLICATION</sub>
+#### `01` &nbsp; TAVEON LABS &nbsp;—&nbsp; <sub>PERSONAL SOFTWARE STUDIO &amp; SHIPPED APP</sub>
 
 <a href="https://play.google.com/store/apps/details?id=com.maitri.mobile">
   <img src="./assets/work-digii.svg" alt="Taveon LABS — Digii+ on Google Play" width="100%" />
@@ -108,7 +108,7 @@
 flowchart LR
     DEV["SHUBHAM BHARDWAJ<br/>Software Developer"]
 
-    LAB["TAVEON LABS<br/>Independent App Lab"]
+    LAB["TAVEON LABS<br/>Personal App Studio"]
     DIGII["DIGII+<br/>Google Play · Live"]
 
     ADD["ADDITIONAL WORK<br/>Community & External"]
@@ -119,8 +119,62 @@ flowchart LR
     DEV --> ADD
     ADD --> ROBO
 
-    style DEV fill:#0B0B0E,stroke:#FF2E00,stroke-width:2px,color:#EFECE6
-    style LAB fill:#0B0B0E,stroke:#EFECE6,stroke-width:1.5px,color:#EFECE6
-    style DIGII fill:#081410,stroke:#10B981,stroke-width:2px,color:#EFECE6
-    style ADD fill:#0B0B0E,stroke:#7A7A85,stroke-width:1.5px,color:#EFECE6
-    style ROBO fill:#160C08,stroke:#EA580C,stroke-width:2px,color:#EFECE6
+    style DEV fill:#070709,stroke:#FF2E00,stroke-width:2px,color:#EFECE6
+    style LAB fill:#070709,stroke:#EFECE6,stroke-width:1.5px,color:#EFECE6
+    style DIGII fill:#060B09,stroke:#10B981,stroke-width:2px,color:#EFECE6
+    style ADD fill:#070709,stroke:#7A7A85,stroke-width:1.5px,color:#EFECE6
+    style ROBO fill:#0B0807,stroke:#EA580C,stroke-width:2px,color:#EFECE6
+```
+
+<br />
+
+---
+
+<a id="engineering-stack"></a>
+
+#### `04` &nbsp; ENGINEERING STACK &nbsp;—&nbsp; <sub>WARM ALABASTER LEDGER</sub>
+
+<a href="https://shubhambhrdwj.github.io/ShubhamBhrdwj/#act-stack">
+  <img src="./assets/stack-alabaster.svg" alt="Engineering Stack — Languages, Mobile & Web, Systems & QA" width="100%" />
+</a>
+
+<br />
+
+---
+
+<a id="channels"></a>
+
+#### `05` &nbsp; CHANNELS &amp; DIRECT CONTACT &nbsp;—&nbsp; <sub>GURUGRAM, IN</sub>
+
+<table width="100%">
+  <tr>
+    <td width="30%"><strong>Interactive Portfolio</strong></td>
+    <td width="50%"><code>shubhambhrdwj.github.io/ShubhamBhrdwj</code></td>
+    <td width="20%" align="right"><a href="https://shubhambhrdwj.github.io/ShubhamBhrdwj/"><kbd>&nbsp;VISIT ↗&nbsp;</kbd></a></td>
+  </tr>
+  <tr>
+    <td><strong>GitHub</strong></td>
+    <td><code>github.com/ShubhamBhrdwj</code></td>
+    <td align="right"><a href="https://github.com/ShubhamBhrdwj"><kbd>&nbsp;OPEN ↗&nbsp;</kbd></a></td>
+  </tr>
+  <tr>
+    <td><strong>LinkedIn</strong></td>
+    <td><code>linkedin.com/in/mr-shubham-bhardwaj</code></td>
+    <td align="right"><a href="https://www.linkedin.com/in/mr-shubham-bhardwaj/"><kbd>&nbsp;OPEN ↗&nbsp;</kbd></a></td>
+  </tr>
+  <tr>
+    <td><strong>Taveon LABS — Play Store</strong></td>
+    <td><code>Google Play Developer Console</code></td>
+    <td align="right"><a href="https://play.google.com/store/apps/dev?id=9213099417930882726"><kbd>&nbsp;OPEN ↗&nbsp;</kbd></a></td>
+  </tr>
+  <tr>
+    <td><strong>Taveon LABS — LinkedIn</strong></td>
+    <td><code>linkedin.com/company/taveon-labs</code></td>
+    <td align="right"><a href="https://www.linkedin.com/company/taveon-labs"><kbd>&nbsp;OPEN ↗&nbsp;</kbd></a></td>
+  </tr>
+  <tr>
+    <td><strong>Direct Email</strong></td>
+    <td><code>shubhamshout2007@gmail.com</code></td>
+    <td align="right"><a href="mailto:shubhamshout2007@gmail.com"><kbd>&nbsp;MAIL ↗&nbsp;</kbd></a></td>
+  </tr>
+</table>
